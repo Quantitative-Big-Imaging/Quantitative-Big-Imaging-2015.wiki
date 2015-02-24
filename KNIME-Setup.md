@@ -1,3 +1,9 @@
+# About and Getting Started
+- KNIME Website: http://knime.org
+- Examples, Tutorials, Webinars on KNIME Image Processing: http://knime.imagej.net
+- [Image Processing Example Workflows](https://tech.knime.org/community/image-processing#exampleworkflows)
+- Need help? Ask in the KNIME Forum: http://tech.knime.org/forum
+
 # Setup
 ## on D61.1 Machines
 KNIME is already installed so you can start it by typing ```Alt+F2``` (a Run Application dialog appears) and type ```knime``` and click run 
@@ -41,4 +47,6 @@ In KNIME it is possible to have 'Workflows Variables' these are parameters that 
  - 'INTEGER' for a natural / round number
  - 'STRING' for a name or character
 1. Set the default value (this can be changed later)
+
+
 
