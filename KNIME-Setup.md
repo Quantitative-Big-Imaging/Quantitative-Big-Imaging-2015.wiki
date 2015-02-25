@@ -12,7 +12,16 @@ KNIME is already installed so you can start it by typing ```Alt+F2``` (a Run App
 - To install KNIME follow the instructions on http://tech.knime.org/wiki/install-knime-image-processing
 - Click the download link and download the version with Community Extensions
 
-## Installing the latest Image Processing Extensions
+## Updating to the latest Image Processing Extensions
+It might be necessary to uninstall the old version, before you can update to the newest
+
+### Uninstalling the old version
+1. Go to the Help menu Help->Install New Software...
+1. Click 'What is already installed'
+1. Select all that start with 'KNIME Image Processing'
+1. Click 'Uninstall'
+
+### Installing the latest Image Processing Extensions
 
 1. Go to the Help menu Help->Install New Software...
 1. Click 'Available Software Sites'
@@ -21,6 +30,8 @@ KNIME is already installed so you can start it by typing ```Alt+F2``` (a Run App
 1. Expand 'KNIME Community Contributions - Imaging'
   1. Check 'KNIME Image Processing - ImageJ Integration (Beta)' and click 'Next'
   1. Complete the install
+  1. Click 'OK' when it warns you about installing unsigned content
+
 # Knime Basics
 - Creating a node can be done by going to the 'Node Repository' and finding it inside the tree or typing the name next to the magnifying glass icon. 
 - Under each node is a status light
