@@ -53,8 +53,9 @@ It might be necessary to uninstall the old version, before you can update to the
 # Loading Workflows
 
 An existing workflow can be loaded from a folder or a zip file (that has been exported from KNIME).
+
 1. Select ```File -> Import KNIME Workflow...```
-1, If it is a directory, then select 'Select Root Directory' and click 'Browse..'
+1. If it is a directory, then select 'Select Root Directory' and click 'Browse..'
 1. If it is a zip file, then select 'Select archive file' and click 'Browse...'
 1. _If you have downloaded the file with a web-browser it probably is in your 'Downloads' folder_
 1. Select the 'Destination' (in your workspace) by clicking 'Browse' in 'Select Destination' tab
