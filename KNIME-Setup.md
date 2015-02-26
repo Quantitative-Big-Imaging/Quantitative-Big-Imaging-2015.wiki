@@ -12,6 +12,7 @@ KNIME is already installed so you can start it by typing ```Alt+F2``` (a Run App
 - To install KNIME follow the instructions on http://tech.knime.org/wiki/install-knime-image-processing
 - Click the download link and download the version with Community Extensions
 
+
 ## Updating to the latest Image Processing Extensions
 It might be necessary to uninstall the old version, before you can update to the newest
 
@@ -45,8 +46,16 @@ It might be necessary to uninstall the old version, before you can update to the
  - 'Reset' resets the current node (clears the output) and resets all subsequent nodes
  - One of the last options is usually the '... Table' which contains the results (only after execution)
 
-## Workflow Variables
+# Loading Workflows
+An existing workflow can be loaded from a folder or a zip file (that has been exported from KNIME).
+1. Select ```File -> Import KNIME Workflow...```
+1, If it is a directory, then select 'Select Root Directory' and click 'Browse..'
+1. If it is a zip file, then select 'Select archive file' and click 'Browse...'
+1. _If you have downloaded the file with a web-browser it probably is in your 'Downloads' folder_
+1. Select the 'Destination' (in your workspace) by clicking 'Browse' in 'Select Destination' tab
+1. Click Finish
 
+# Workflow Variables
 In KNIME it is possible to have 'Workflows Variables' these are parameters that can be set externally to adjust settings like the 'Noise Level'.
 ### Add a new workspace variable
 1. Right click the workflow you are working on
