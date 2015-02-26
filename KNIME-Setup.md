@@ -18,7 +18,7 @@ KNIME is already installed so you can start it by typing ```Alt+F2``` (a Run App
 
 It might be necessary to uninstall the old version, before you can update to the newest
 
-### Uninstalling the old version
+### Uninstalling the old version (should not be necessary for the D61.1 computers, but if you have installed KNIME yourself, you might want to try)
 
 1. Go to the Help menu Help->Install New Software...
 1. Click 'What is already installed'
