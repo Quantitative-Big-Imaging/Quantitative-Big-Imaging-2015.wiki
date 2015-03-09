@@ -11,26 +11,8 @@ KNIME is already installed so you can start it by typing ```Alt+F2``` (a Run App
 ## On your local machine
 
 - To install KNIME follow the instructions on http://tech.knime.org/wiki/install-knime-image-processing
-- Click the download link and download the version with Community Extensions
+- Click the download link and download the version with __Community Extensions__ (around 1.1GB in size since it has all the tools available in KNIME and not just the core, they can be downloaded and installed later, but it is easier to put them in from the beginning)
 
-## Installing Missing Extensions
-### Question
-- In the Exercise 1 of Image Enhancement Class, the last step is to create a node 'Math Formulars', however, I could not find such a node in my node list. Also I could not use the corresponding node downloaded from the course webpage.
-
-### Problem
-- Error info:  __Node can't be executed - Node "Math Formula" not available (provided by "KNIME GmbH, Konstanz, Germany"; plugin "org.knime.ext.jep" is not installed)__
-
-### Answer
-When you first install KNIME, it is important to download the larger one with all packages included (~1.1Gb) since that has many of the other nodes that are used (if you do this you will need to reinstall the newest image processing tools as you did before) 
-Alternatively you can install 
-
-1. Go to the Help menu Help->Install New Software...
-1. Change 'Work With' to 'KNIME Desktop Update Site'
-1. if this is missing manually add it by clicking 'Available Software Sites'
- - Click 'Add'
- - Type ```KNIME Desktop Update Site``` for the name and ```http://www.knime.org/update/2.11/``` for the address
-1. Expand the 'KNIME & Extensions'
-1. Check the box next to 'KNIME Math Expression (JEP)'
 
 ## Updating to the latest Image Processing Extensions
 
@@ -54,6 +36,24 @@ It might be necessary to uninstall the old version, before you can update to the
   1. Complete the install
   1. Click 'OK' when it warns you about installing unsigned content
 
+## Installing Missing Extensions
+### Question
+- In the Exercise 1 of Image Enhancement Class, the last step is to create a node 'Math Formulars', however, I could not find such a node in my node list. Also I could not use the corresponding node downloaded from the course webpage.
+
+### Problem
+- Error info:  __Node can't be executed - Node "Math Formula" not available (provided by "KNIME GmbH, Konstanz, Germany"; plugin "org.knime.ext.jep" is not installed)__
+
+### Answer
+When you first install KNIME, it is important to download the larger one with all packages included (~1.1Gb) since that has many of the other nodes that are used (if you do this you will need to reinstall the newest image processing tools as you did before) 
+Alternatively you can install 
+
+1. Go to the Help menu Help->Install New Software...
+1. Change 'Work With' to 'KNIME Desktop Update Site'
+1. if this is missing manually add it by clicking 'Available Software Sites'
+ - Click 'Add'
+ - Type ```KNIME Desktop Update Site``` for the name and ```http://www.knime.org/update/2.11/``` for the address
+1. Expand the 'KNIME & Extensions'
+1. Check the box next to 'KNIME Math Expression (JEP)'
 # Knime Basics
 
 - Creating a node can be done by going to the 'Node Repository' and finding it inside the tree or typing the name next to the magnifying glass icon. 
@@ -82,7 +82,9 @@ An existing workflow can be loaded from a folder or a zip file (that has been ex
 # Workflow Variables
 
 In KNIME it is possible to have 'Workflows Variables' these are parameters that can be set externally to adjust settings like the 'Noise Level'.
+
 ### Add a new workspace variable
+
 1. Right click the workflow you are working on
 1. Select 'Workspace Variables'
 1. Click the 'Add' button
