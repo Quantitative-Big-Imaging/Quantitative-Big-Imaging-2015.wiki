@@ -36,7 +36,7 @@ It might be necessary to uninstall the old version, before you can update to the
   1. Complete the install
   1. Click 'OK' when it warns you about installing unsigned content
 
-## Install Nightly extension for KNIME
+## Install Nightly Image Processing Extensions
 
 The 'Nightly' version of the Image Processing Extensions is less well tested, but much more feature rich.
 
