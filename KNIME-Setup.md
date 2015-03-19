@@ -36,7 +36,23 @@ It might be necessary to uninstall the old version, before you can update to the
   1. Complete the install
   1. Click 'OK' when it warns you about installing unsigned content
 
+## Install Nightly extension for KNIME
+
+The 'Nightly' version of the Image Processing Extensions is less well tested, but much more feature rich.
+
+1. Go to the Help menu: Help -> Install New Softwares.
+2. On the top right, click 'Add'.
+3. Type inside 'Location' this address: http://tech.knime.org/update/community-contributions/trunk.
+4. Press 'Ok'; this address is now inside 'Work with'.
+5. Select the address and a list of options pops up.
+6. Select the extensions for Image Processing.
+
 ## Installing Missing Extensions
+### Question
+GraphCut 2D does not work with interactive annotator or predetermined labels
+### Answer
+The standard and stable versions of KNIME Image Processing Extensions have a bug in this node. You need to update to the 'Nightly' to get the fix. To update to Nightly follow the instructions above
+
 ### Question
 - In the Exercise 1 of Image Enhancement Class, the last step is to create a node 'Math Formulars', however, I could not find such a node in my node list. Also I could not use the corresponding node downloaded from the course webpage.
 
