@@ -47,6 +47,21 @@ The 'Nightly' version of the Image Processing Extensions is less well tested, bu
 5. Select the address and a list of options pops up.
 6. Select the extensions for Image Processing.
 
+## Configure path to R within KNIME
+
+It may happen that KNIME does not manage to aumatically find the path where R is installed; in this
+case, R extensions will not work within KNIME, although succefully installed through KNIME package manager.
+To fix this problem, follow these instructions:
+
+1. Open a terminal, type "R" and press Enter.
+2. If R is effectively installed on your machine, an interface will be started on the terminal.
+3. Type ".libPaths()" and you will get a path like "/usr/pack/r-3.0.1-bs/amd64-debian-linux7.0/lib/R/library/".
+4. Open an other window on the terminal and type "ls /usr/pack/r-3.0.1-bs/amd64-debian-linux7.0/lib/R/".
+5. In the list of files and folders, you should see a "/bin" and a "/lib" folder.
+6. In KNIME, go to File -> Preferences; on the left panel, select "KNIME -> R".
+7. Paste the path you found before (in our case "/usr/pack/r-3.0.1-bs/amd64-debian-linux7.0/lib/R/") inside
+   "Path to R Home" and click "Apply".
+
 ## Setting Up Python
 ### on D61.1 Machines
 Python is already installed, but needs additionally the ```protobuf``` and ```pandas``` packages to communicate with KNIME. These can be installed by typing the following lines on the command line (create a new terminal)
