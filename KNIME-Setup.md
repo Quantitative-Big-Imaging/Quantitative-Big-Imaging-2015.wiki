@@ -36,6 +36,15 @@ It might be necessary to uninstall the old version, before you can update to the
   1. Complete the install
   1. Click 'OK' when it warns you about installing unsigned content
 
+### Installing FIJI Plugins (ImageJ1 Macro)
+To use all of the standard ImageJ plugins (from FIJI) you need to manually add them to the KNIME ImageJ1 plugins directory.
+
+1. Download FIJI from this [site](http://fiji.sc/Downloads), we recommend the "Fiji continuous release" for the D61.1 machines, [the link](http://jenkins.imagej.net/job/Stable-Fiji/lastSuccessfulBuild/artifact/fiji-linux64.tar.gz)
+1. Extract the files and located the 'Plugins' folder
+1. Open KNIME
+1. Change the plugins folder from ```...plugins/org.knime.knip.imagej1_0.9.1.201501182101/plugins``` to the folder you have just extracted with FIJI.
+1. Now both FIJI and ImageJ1 Macro in KNIME have access to the same set of plugins
+
 ## Install Nightly Image Processing Extensions
 
 The 'Nightly' version of the Image Processing Extensions is less well tested, but much more feature rich.
