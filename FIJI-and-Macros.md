@@ -12,7 +12,7 @@ For this exercise you will need to enhance the set of tools KNIME has access to 
 - macro-recording feature that allows you to record operations and apply the same steps in a folder full of ￼￼￼images
 - not all features are supported so be careful
 
-1. You can run a Macro again by going to _New_ -> _Script, pasting the code in
+1. You can run a Macro again by going to _New_ -> _Script_, pasting the code in
 1. Set the _Language_ -> to _ImageJ Macro_
 1. _Run_
 
