@@ -2,7 +2,7 @@
 FIJI is very useful for interactive/exploratory analysis since you see immediately the results and you can test a variety of different plugins, filters, analyses very easily. There are hundreds of possible plugins to test and play around with and it is definitely worth-while to explore the images provided, or your own to figure out how each one works.
 
 # Install FIJI and Plugins
-For this exercise you will need to enhance the set of tools KNIME has access to using the plugins built into FIJI. Follow the instructions [here](https://github.com/kmader/Quantitative-Big-Imaging-2015/wiki/KNIME-Setup#installing-fiji-plugins-imagej1-macro) for isntalling FIJI and setting the KNIME ImageJ1 Macro to find it's plugin folder
+For this exercise you will need to enhance the set of tools KNIME has access to using the plugins built into FIJI. Follow the instructions [here](https://github.com/kmader/Quantitative-Big-Imaging-2015/wiki/KNIME-Setup#installing-fiji-plugins-imagej1-macro) for installing FIJI and setting the KNIME ImageJ1 Macro to find it's plugin folder
 
 
 # Recording Macros
@@ -12,8 +12,8 @@ For this exercise you will need to enhance the set of tools KNIME has access to 
 - macro-recording feature that allows you to record operations and apply the same steps in a folder full of ￼￼￼images
 - not all features are supported so be careful
 
-1. You can run a Macro again by going to _New_ $\rightarrow$ _Script, pasting the code in
-1. Set the _Language_ $\rightarrow$ to _ImageJ Macro_
+1. You can run a Macro again by going to _New_ -> _Script, pasting the code in
+1. Set the _Language_ -> to _ImageJ Macro_
 1. _Run_
 
 ## Creating a Scripted Analysis
@@ -38,12 +38,12 @@ for (threshold=90; threshold<110; threshold++) {
 ## Create a new Macro
 Use [these](https://gist.github.com/kmader/cc8bf9fa2e0a50b65909) starting macros and scripts 
 
-1. Plugins $\rightarrow$ New $\rightarrow$ Macro
-2. Language $\rightarrow$  ImageJ Macro
+1. Plugins -> New -> Macro
+2. Language ->  ImageJ Macro
 3. Type or paste code in and run
 
 # Using Macro's in Matlab with MIJI
-
+[MIJ](http://bigwww.epfl.ch/sage/soft/mij/) offers the ability to use FIJI plugins within Matlab as well. The basic [functions](http://bigwww.epfl.ch/sage/soft/mij/doc/index.html) handle moving images back and forth between ImageJ and Matlab, but using plugins and commands is straight-forward as well.
 ## Macros to MIJI
 For many commands, the results from macro recording can be directly used in Matlab/MIJI by making the following changes
 
@@ -53,7 +53,7 @@ For many commands, the results from macro recording can be directly used in Matl
 ```{imagej}
 run("Compute Curvatures", "compute sigma=0.5000 use order");
 ```
-$$ \downarrow \textrm{Becomes} $$
+- Becomes
 ```{matlab}
 MIJ.run('Compute Curvatures', 'compute sigma=0.5000 use order');
 ```
