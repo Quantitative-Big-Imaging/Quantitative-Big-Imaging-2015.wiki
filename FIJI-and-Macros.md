@@ -42,8 +42,46 @@ Use [these](https://gist.github.com/kmader/cc8bf9fa2e0a50b65909) starting macros
 2. Language ->  ImageJ Macro
 3. Type or paste code in and run
 
+## Special FIJI Plugins in KNIME
+### Thickness Analysis
+To use the Local Thickness Analysis create a new 'ImageJ Macro' node, add 'Pure Code' and paste the following text 
+
+```{imagej}
+run("Local Thickness (complete process)", "threshold=1");
+run("32-bit");
+minVal=0.0;
+maxVal=256.0;
+binCount=512;
+counts=newArray(binCount);
+for(curslice=1;curslice<=nSlices();curslice++) {
+ setSlice(curslice);
+ getHistogram(values, slicecounts, binCount, minVal,maxVal);
+ for (row=0; row<binCount; row++) {
+   counts[row]+=slicecounts[row];
+ }
+}
+
+for (row=0; row<binCount; row++) { 
+       setResult("Diameter", row, row*(maxVal-minVal)/binCount+minVal); 
+       setResult("Count", row, counts[row]); 
+ } 
+ updateResults(); 
+```
+
+### 3D Object Counter
+To use the 3D Object counter create a new 'ImageJ Macro' node, add 'Pure Code' and paste the following text 
+
+```{imagej}
+run("3D OC Options", "volume surface nb_of_obj._voxels nb_of_surf._voxels integrated_density mean_gray_value std_dev_gray_value median_gray_value minimum_gray_value maximum_gray_value centroid mean_distance_to_surface std_dev_distance_to_surface median_distance_to_surface centre_of_mass bounding_box dots_size=5 font_size=10 show_numbers white_numbers redirect_to=none");
+run("3D Objects Counter", "threshold=0 slice=0 min.=0 max.=160000 surfaces statistics summary");
+```
+
+The results come out in the table port (the bottom one), if you place in multiple images (rows), the output will all be concatenated together. Use the 'Chunk Loop' node to process them one by one.
+
+
 # Using Macro's in Matlab with MIJI
 [MIJ](http://bigwww.epfl.ch/sage/soft/mij/) offers the ability to use FIJI plugins within Matlab as well. The basic [functions](http://bigwww.epfl.ch/sage/soft/mij/doc/index.html) handle moving images back and forth between ImageJ and Matlab, but using plugins and commands is straight-forward as well.
+
 ## Macros to MIJI
 For many commands, the results from macro recording can be directly used in Matlab/MIJI by making the following changes
 
@@ -57,3 +95,5 @@ run("Compute Curvatures", "compute sigma=0.5000 use order");
 ```{matlab}
 MIJ.run('Compute Curvatures', 'compute sigma=0.5000 use order');
 ```
+
+
